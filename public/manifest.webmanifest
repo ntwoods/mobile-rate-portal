@@ -1,0 +1,24 @@
+{
+  "name": "Marketing Rate Portal",
+  "short_name": "Rate Portal",
+  "description": "Mobile-first marketing rate portal for snapshots and party-agreed locking.",
+  "display": "standalone",
+  "start_url": ".",
+  "scope": ".",
+  "background_color": "#f5f8fe",
+  "theme_color": "#1f74d6",
+  "icons": [
+    {
+      "src": "icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

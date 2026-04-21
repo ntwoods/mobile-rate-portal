@@ -1,0 +1,134 @@
+﻿.root {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-4);
+  display: grid;
+  gap: var(--space-3);
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.headLeft {
+  min-width: 0;
+}
+
+.headRight {
+  display: grid;
+  justify-items: end;
+  gap: var(--space-2);
+}
+
+.category {
+  margin: 0;
+  color: var(--color-primary-strong);
+  font-size: var(--font-size-xxs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.product {
+  margin: var(--space-1) 0 0;
+  font-size: var(--font-size-md);
+  line-height: var(--line-tight);
+}
+
+.terms {
+  margin: var(--space-1) 0 0;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+.lockedBadge,
+.unlockedBadge {
+  min-height: 28px;
+  border-radius: var(--radius-pill);
+  padding: 0 var(--space-3);
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--font-size-xxs);
+  font-weight: var(--font-weight-semibold);
+}
+
+.lockedBadge {
+  background: color-mix(in srgb, var(--color-success) 18%, white);
+  color: var(--color-success);
+  border: 1px solid color-mix(in srgb, var(--color-success) 34%, white);
+}
+
+.unlockedBadge {
+  background: color-mix(in srgb, var(--color-warning) 16%, white);
+  color: var(--color-warning);
+  border: 1px solid color-mix(in srgb, var(--color-warning) 30%, white);
+}
+
+.edit {
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-bg-soft);
+  color: var(--color-primary-strong);
+  border-radius: var(--radius-pill);
+  padding: 0 var(--space-3);
+  min-height: 36px;
+}
+
+.hero {
+  border: 1px solid var(--color-blue-200);
+  background: linear-gradient(135deg, var(--color-blue-50), #ffffff);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+}
+
+.heroLabel {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xxs);
+}
+
+.heroValue {
+  margin: var(--space-1) 0 0;
+  color: var(--color-primary-strong);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-tight);
+}
+
+.heroMeta {
+  margin: var(--space-1) 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xxs);
+}
+
+.meta {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.check {
+  min-height: 44px;
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-md);
+  padding: var(--space-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-xs);
+  text-align: center;
+}
+
+.check input {
+  width: 18px;
+  height: 18px;
+}

@@ -1,0 +1,18 @@
+.root {
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  padding: var(--space-5);
+  text-align: center;
+}
+
+.root h3 {
+  margin: 0;
+  font-size: var(--font-size-md);
+}
+
+.root p {
+  margin: var(--space-2) 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}

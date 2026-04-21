@@ -1,0 +1,18 @@
+.root {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.item {
+  min-height: 56px;
+  border: 0;
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xxs);
+  font-weight: var(--font-weight-medium);
+}
+
+.active {
+  color: var(--color-primary-strong);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--color-primary) 14%, white), transparent 65%);
+}

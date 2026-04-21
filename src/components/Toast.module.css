@@ -1,0 +1,60 @@
+.root {
+  position: fixed;
+  left: var(--space-3);
+  right: var(--space-3);
+  bottom: calc(82px + env(safe-area-inset-bottom));
+  z-index: var(--z-toast);
+  pointer-events: none;
+  transform: translateY(14px);
+  opacity: 0;
+  transition: opacity var(--duration-medium) var(--ease-standard), transform var(--duration-medium) var(--ease-standard);
+}
+
+.open {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toast {
+  pointer-events: auto;
+  min-height: 48px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-2) var(--space-3);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.toast p {
+  margin: 0;
+  font-size: var(--font-size-xs);
+  line-height: var(--line-base);
+}
+
+.toast button {
+  min-height: 34px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.24);
+  color: inherit;
+  font-size: var(--font-size-xxs);
+  font-weight: var(--font-weight-semibold);
+  padding: 0 var(--space-2);
+}
+
+.success {
+  background: linear-gradient(130deg, #0a7f52, #0d9660);
+  color: #ffffff;
+}
+
+.error {
+  background: linear-gradient(130deg, #ab243e, #c8384f);
+  color: #ffffff;
+}
+
+.info {
+  background: linear-gradient(130deg, var(--color-primary), #3478dc);
+  color: #ffffff;
+}
